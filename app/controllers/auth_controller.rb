@@ -22,5 +22,5 @@ class AuthController < ApplicationController
         error: "Invalid credentials"
       }, status: :unauthorized
     end
-
+  end
 end

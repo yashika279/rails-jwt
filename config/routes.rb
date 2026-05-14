@@ -7,6 +7,7 @@ Rails.application.routes.draw do
   post '/login', to: 'auth#login'
   get 'profile', to: 'users#profile'
   post '/signup', to: 'users#create'
+  post '/refresh', to: 'auth#refresh'
   # Defines the root path route ("/")
   # root "posts#index"
 end
